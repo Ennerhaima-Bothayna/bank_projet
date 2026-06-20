@@ -1,0 +1,13 @@
+.App {
+  min-height: 100vh;
+}
+
+.loading-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 1.5rem;
+  color: #ff6b35;
+  background: linear-gradient(135deg, #fff5f0 0%, #ffe8d6 100%);
+}

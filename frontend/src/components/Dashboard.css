@@ -1,0 +1,9 @@
+.dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ce602a 0%, #ffe8d6 100%);
+}
+
+.dashboard-content {
+  min-height: calc(100vh - 80px);
+  
+}
